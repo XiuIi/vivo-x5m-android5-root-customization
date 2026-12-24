@@ -1,0 +1,39 @@
+# Build outputs and binaries
+build/
+dist/
+*.apk
+*.apk.idsig
+*.dex
+*.class
+*.o
+*.so
+*.img
+*.bin
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Firmware / dumps / backups
+firmware/
+backup/
+dumps/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.orig
+*.orig.gz
+.DS_Store
+
+# Signing material
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key

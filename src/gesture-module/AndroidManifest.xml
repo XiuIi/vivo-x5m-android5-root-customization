@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="dev.legacy.android.gesturemod"
+    android:versionCode="1"
+    android:versionName="1.0">
+    <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="21" />
+    <application android:label="SystemUI Gesture Module">
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="Top-left notification shade, top-right control center, bottom running-app list, edge back" />
+        <meta-data android:name="xposedminversion" android:value="89" />
+    </application>
+</manifest>
